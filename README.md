@@ -33,9 +33,12 @@
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:msantinoniblanco@frba.utn.edu.ar)
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF7139?style=for-the-badge&logo=netlify&logoColor=white)](https://portfoliomilu.netlify.app/)
 
-## 🏆 GitHub Trophies
+## 🏆 Highlights
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=milesantinoni&theme=onedark&no-frame=true&margin-w=15&row=1)
+![UTN](https://img.shields.io/badge/UTN-Ing.%20en%20Sistemas-1f6feb?style=for-the-badge)
+![Full Stack](https://img.shields.io/badge/Codo%20a%20Codo-Full%20Stack-8957e5?style=for-the-badge)
+![Testing](https://img.shields.io/badge/Professional-Testing%20Master-2da44e?style=for-the-badge)
+![BI](https://img.shields.io/badge/Business%20Intelligence-Consulting-d29922?style=for-the-badge)
 
 ## 🛠️ Proyectos destacados
 
