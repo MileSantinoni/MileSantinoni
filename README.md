@@ -56,7 +56,7 @@
 
 ## 📊 GitHub Stats
 
-![Stats](https://github-readme-stats.vercel.app/api?username=milesantinoni&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&hide=stars,issues,contribs&custom_title=Mi%20actividad%20en%20GitHub&include_all_commits=true)
+![Stats](https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=milesantinoni&layout=compact&theme=tokyonight&hide_border=true)
 
 <!--
