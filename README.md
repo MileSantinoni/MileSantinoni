@@ -1,4 +1,4 @@
-### 👋 Hola, soy Milena Santinoni
+### 👋🩷 Hola, soy Milena Santinoni
 
 - 🎓 Estudiante de Ingeniería en Sistemas de Información en la UTN FRBA
 - 🎨 También hago diseño de interfaces (Figma) y gráfico digital
@@ -56,7 +56,7 @@
 
 ## 📊 GitHub Stats
 
-![Stats](https://github-readme-stats.vercel.app/api?username=milesantinoni&show_icons=true&theme=tokyonight&hide_border=true)
+![Stats](https://github-readme-stats.vercel.app/api?username=milesantinoni&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&hide=stars,issues,contribs&custom_title=Mi%20actividad%20en%20GitHub&include_all_commits=true)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=milesantinoni&layout=compact&theme=tokyonight&hide_border=true)
 
 <!--
