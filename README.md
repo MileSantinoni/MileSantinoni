@@ -35,12 +35,11 @@
 
 ## 🏆 GitHub Trophies
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=TU_USUARIO&theme=onedark&no-frame=true&margin-w=15&row=1)
+![Trophies](https://github-profile-trophy.vercel.app/?username=milesantinoni&theme=onedark&no-frame=true&margin-w=15&row=1)
 
 ## 🛠️ Proyectos destacados
 
-- [![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=milesantinoni&repo=TPA_DonaTrack_Grupo11&theme=tokyonight&hide_border=true)]([(https://github.com/MileSantinoni/TPA_DonaTrack_Grupo11)]) 
-Construimos en equipo desde 0 un sistema de trazabilidad de donaciones, desde el diseño de las clases hasta la implementación y despliegue, utilizando Java, PostgreSQL, Javalin. 
+- 🧡 DonaTrack (proyecto académico): Construimos en equipo desde 0 un sistema de trazabilidad de donaciones, desde el diseño de las clases hasta la implementación y despliegue, utilizando Java, PostgreSQL, Javalin. 
   
 - 🤖 EntrenadOS (proyecto académico): Desarrollamos un sistema distribuido que imita el funcionamiento de un sistema operativo con sus distintos módulos: core, storage, placa y planificador. Utilizando lenguaje C y librerías provistas por la cátedra.
 
@@ -54,8 +53,8 @@ Construimos en equipo desde 0 un sistema de trazabilidad de donaciones, desde el
 
 ## 📊 GitHub Stats
 
-![Stats](https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight&hide_border=true)
+![Stats](https://github-readme-stats.vercel.app/api?username=milesantinoni&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=milesantinoni&layout=compact&theme=tokyonight&hide_border=true)
 
 <!--
 **MileSantinoni/MileSantinoni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
